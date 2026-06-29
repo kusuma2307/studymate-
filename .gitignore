@@ -1,0 +1,26 @@
+# --- Node / Next.js (frontend) ---
+node_modules/
+.next/
+out/
+.vercel/
+
+# --- Python (backend) ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- secrets (NEVER commit) ---
+.env
+.env.*
+!.env.example
+
+# --- runtime data (uploads, indexes, temp) ---
+backend/data/index/
+backend/data/blobs/
+backend/data/tmp/
+backend/data/manifest.json
+
+# --- misc ---
+.DS_Store
+*.log

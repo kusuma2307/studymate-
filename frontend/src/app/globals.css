@@ -1,0 +1,24 @@
+/* Tailwind v4 WITHOUT preflight, so it coexists cleanly with MUI's CssBaseline.
+   We import only the theme + utilities layers (preflight is the reset we skip). */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* MUI assumes a global border-box reset (normally provided by preflight/CssBaseline).
+   Without it, padded elements render larger than intended and outlined-input
+   label notches break. Restore it explicitly. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
